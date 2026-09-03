@@ -1,38 +1,54 @@
-# Hi, I'm Yathartha Srivastava 👋
+<div align="center">
 
-### Computer Science Engineering Student | Software Developer | Problem Solver
+<img src="https://raw.githubusercontent.com/YatharthaSrivastava/YatharthaSrivastava/main/banner.png" width="100%" alt="Yathartha Srivastava">
 
-I'm a **Computer Science Engineering student** focused on building practical software, strengthening my problem-solving abilities, and developing a strong foundation in **software engineering and AI-driven applications**.
+<br>
 
-Currently, I'm working on **Data Structures & Algorithms in C++**, full-stack web development, and AI/ML-based applications.
+### Computer Science Engineering Student · Software Developer · Problem Solver
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 Computer Science Engineering Student
+I'm a **Computer Science Engineering student** focused on building practical software, strengthening my problem-solving skills, and developing a strong foundation in software engineering.
+
+* 🎓 CSE Student
 * 💻 Interested in **Software Development & Problem Solving**
 * 🧠 Practicing **Data Structures & Algorithms in C++**
-* 🌐 Building full-stack web applications
+* 🌐 Building **full-stack web applications**
 * 🤖 Exploring **AI/ML and AI-powered applications**
-* 🔧 Working with Git, GitHub, APIs, databases, and modern development tools
-* 🚀 Focused on turning ideas into **functional, real-world software**
+* 🔧 Working with APIs, databases, Git & GitHub
+* 🚀 Focused on turning ideas into **functional, real-world solutions**
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages:** C · C++ · Python · Java
+### Languages
 
-**Frontend:** HTML · CSS · JavaScript · React
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
+</p>
 
-**Backend:** Node.js · Python
+### Frontend
 
-**Databases:** MySQL · MongoDB
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-**Tools:** Git · GitHub · VS Code · npm
+### Backend & Databases
 
-**Currently Exploring:** DSA · AI/ML · Full-Stack Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,python,mysql,mongodb" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
+</p>
 
 ---
 
@@ -40,13 +56,11 @@ Currently, I'm working on **Data Structures & Algorithms in C++**, full-stack we
 
 ### 🌿 AyurSutra
 
-A modern web platform focused on bringing **Ayurvedic knowledge and digital technology together** through an interactive user experience.
+A modern web platform focused on bringing **Ayurvedic knowledge and digital technology together** through an interactive and user-friendly experience.
 
-**Technologies:** React · JavaScript · HTML · CSS · Backend APIs · Database
+**Focus:** Full-Stack Development · Responsive UI · API Integration · Database
 
-**Focus:** Full-stack development · Responsive UI · API integration · Application architecture
-
-🔗 **Repository:** [AyurSutra](https://github.com/YatharthaSrivastava/AyurSutra)
+🔗 **[View Repository](https://github.com/YatharthaSrivastava/AyurSutra)**
 
 ---
 
@@ -54,46 +68,98 @@ A modern web platform focused on bringing **Ayurvedic knowledge and digital tech
 
 An AI-powered health monitoring platform designed to analyze lifestyle factors such as **activity, sleep, diet, and stress** and provide personalized insights.
 
-**Technologies:** Python · AI/ML · Web Development · APIs · Data Analysis
-
-**Focus:** AI/ML integration · Data analysis · Real-world problem solving · User-focused application development
+**Focus:** AI/ML · Data Analysis · Web Development · Real-World Problem Solving
 
 ---
 
 ## 🧠 DSA & Problem Solving
 
-Currently strengthening my problem-solving skills with **DSA in C++**, focusing primarily on:
+Currently strengthening my problem-solving skills with **DSA in C++**, with a focus on:
 
 **Arrays · Strings · Hashing · Sorting & Searching · Linked Lists · Trees · Graphs**
 
-I practice problems with an emphasis on **understanding solutions and analyzing time and space complexity**.
+I focus on understanding the approach and analyzing **time and space complexity**, rather than just solving problems.
 
 ---
 
 ## 🎯 Current Focus
 
-* Strengthening **DSA & problem-solving**
-* Building **full-stack web applications**
-* Exploring **AI/ML integration**
-* Improving **backend, database, and API development**
-* Building projects that solve **practical problems**
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 🧠 DSA
+
+Problem Solving & Algorithms
+
+</td>
+<td align="center" width="25%">
+
+### 🌐 Full-Stack
+
+Building Practical Applications
+
+</td>
+<td align="center" width="25%">
+
+### 🤖 AI/ML
+
+Exploring AI-Powered Solutions
+
+</td>
+<td align="center" width="25%">
+
+### ⚙️ Engineering
+
+APIs · Databases · Git
+
+</td>
+</tr>
+</table>
 
 ---
 
 
-## 📫 Connect With Me
+## 📈 Development Journey
 
-* 💼 **LinkedIn:** [www.linkedin.com/in/yathartha-srivastava-a5531a392]
-* 🐙 **GitHub:** [github.com/YatharthaSrivastava](https://github.com/YatharthaSrivastava)
+I'm working toward becoming a software engineer with a strong combination of **problem-solving ability, development skills, and engineering fundamentals**.
+
+```text
+Programming Fundamentals
+        ↓
+DSA & Problem Solving
+        ↓
+Full-Stack Development
+        ↓
+AI/ML Integration
+        ↓
+Building Production-Oriented Projects
+```
 
 ---
 
-## 💡 Engineering Mindset
+## 📫 Let's Connect
 
-> **Learn the fundamentals. Build real things. Improve continuously.**
+<div align="center">
 
-I'm focused on developing strong programming fundamentals while applying what I learn through **projects, problem solving, and continuous experimentation**.
+<a href="https://github.com/YatharthaSrivastava">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="www.linkedin.com/in/yathartha-srivastava-a5531a392">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+
+
+</div>
 
 ---
+
+<div align="center">
+
+### 💡 Learn the fundamentals. Build real things. Improve continuously.
 
 ⭐ **Thanks for visiting my profile!**
+
+</div>
