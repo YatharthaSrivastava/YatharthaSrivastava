@@ -14,7 +14,7 @@
 
 I'm a **Computer Science Engineering student** focused on building practical software, strengthening my problem-solving skills, and developing a strong foundation in software engineering.
 
-* 🎓 CSE Student
+* 🎓 Computer Science Engineering Student
 * 💻 Interested in **Software Development & Problem Solving**
 * 🧠 Practicing **Data Structures & Algorithms in C++**
 * 🌐 Building **full-stack web applications**
@@ -74,11 +74,29 @@ An AI-powered health monitoring platform designed to analyze lifestyle factors s
 
 ## 🧠 DSA & Problem Solving
 
-Currently strengthening my problem-solving skills with **DSA in C++**, with a focus on:
+Currently strengthening my problem-solving skills with **DSA in C++**, focusing on:
 
 **Arrays · Strings · Hashing · Sorting & Searching · Linked Lists · Trees · Graphs**
 
-I focus on understanding the approach and analyzing **time and space complexity**, rather than just solving problems.
+I focus on understanding the approach and analyzing **time and space complexity**.
+
+---
+
+## 🚀 Development Journey
+
+Building my skills progressively across **programming, problem solving, and software development**.
+
+**01 · Fundamentals**
+Strengthening C, C++, Python, and Java fundamentals along with core programming concepts.
+
+**02 · DSA & Development**
+Improving problem-solving through DSA in C++ while building full-stack applications with modern web technologies.
+
+**03 · AI & Engineering**
+Exploring AI/ML integration while improving backend development, APIs, databases, deployment, and software engineering practices.
+
+> **Goal:** Combine strong problem-solving skills with practical development to grow into a well-rounded software engineer.
+
 
 ---
 
@@ -119,38 +137,17 @@ APIs · Databases · Git
 
 ---
 
-
-## 📈 Development Journey
-
-I'm working toward becoming a software engineer with a strong combination of **problem-solving ability, development skills, and engineering fundamentals**.
-
-```text
-Programming Fundamentals
-        ↓
-DSA & Problem Solving
-        ↓
-Full-Stack Development
-        ↓
-AI/ML Integration
-        ↓
-Building Production-Oriented Projects
-```
-
----
-
 ## 📫 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/YatharthaSrivastava">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://www.linkedin.com/in/yathartha-srivastava-a5531a392" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="www.linkedin.com/in/yathartha-srivastava-a5531a392">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<a href="https://github.com/YatharthaSrivastava" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
-
-
 
 </div>
 
@@ -159,6 +156,8 @@ Building Production-Oriented Projects
 <div align="center">
 
 ### 💡 Learn the fundamentals. Build real things. Improve continuously.
+
+**Code · Learn · Build · Repeat**
 
 ⭐ **Thanks for visiting my profile!**
 
