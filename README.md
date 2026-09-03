@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/YatharthaSrivastava/YatharthaSrivastava/main/banner.png" width="100%" alt="Yathartha Srivastava">
 
-<br>
-
 ### Computer Science Engineering Student · Software Developer · Problem Solver
 
 </div>
@@ -12,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science Engineering student** focused on building practical software, strengthening my problem-solving skills, and developing a strong foundation in software engineering.
+I'm a **Computer Science Engineering student** focused on building practical software, strengthening problem-solving skills, and developing a strong foundation in software engineering.
 
 * 🎓 Computer Science Engineering Student
 * 💻 Interested in **Software Development & Problem Solving**
@@ -29,26 +27,33 @@ I'm a **Computer Science Engineering student** focused on building practical sof
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js" />
 </p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 </p>
 
-### Backend & Databases
+### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,python,mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi" />
 </p>
 
-### Tools
+### Databases & Services
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
 </p>
+
+### Tools & Deployment
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel" />
+</p>
+
 
 ---
 
@@ -56,9 +61,11 @@ I'm a **Computer Science Engineering student** focused on building practical sof
 
 ### 🌿 AyurSutra
 
-A modern web platform focused on bringing **Ayurvedic knowledge and digital technology together** through an interactive and user-friendly experience.
+A full-stack web platform focused on bringing **Ayurvedic knowledge and digital technology together** through an interactive and user-friendly experience.
 
-**Focus:** Full-Stack Development · Responsive UI · API Integration · Database
+**Tech:** React · Vite · Tailwind CSS · FastAPI · MongoDB · Firebase
+
+**Focus:** Full-Stack Development · Authentication · API Integration · Database Integration · Responsive UI
 
 🔗 **[View Repository](https://github.com/YatharthaSrivastava/AyurSutra)**
 
@@ -68,7 +75,9 @@ A modern web platform focused on bringing **Ayurvedic knowledge and digital tech
 
 An AI-powered health monitoring platform designed to analyze lifestyle factors such as **activity, sleep, diet, and stress** and provide personalized insights.
 
-**Focus:** AI/ML · Data Analysis · Web Development · Real-World Problem Solving
+**Tech:** Python · AI/ML · Web Development · APIs · Data Analysis
+
+**Focus:** AI/ML Integration · Data Analysis · Real-World Problem Solving · User-Focused Application Development
 
 ---
 
@@ -78,62 +87,26 @@ Currently strengthening my problem-solving skills with **DSA in C++**, focusing 
 
 **Arrays · Strings · Hashing · Sorting & Searching · Linked Lists · Trees · Graphs**
 
-I focus on understanding the approach and analyzing **time and space complexity**.
+I emphasize understanding solutions and analyzing **time and space complexity**.
 
 ---
 
 ## 🚀 Development Journey
 
-Building my skills progressively across **programming, problem solving, and software development**.
+Currently building **full-stack applications**, strengthening **DSA in C++**, and exploring **AI-powered software development**.
 
-**01 · Fundamentals**
-Strengthening C, C++, Python, and Java fundamentals along with core programming concepts.
-
-**02 · DSA & Development**
-Improving problem-solving through DSA in C++ while building full-stack applications with modern web technologies.
-
-**03 · AI & Engineering**
-Exploring AI/ML integration while improving backend development, APIs, databases, deployment, and software engineering practices.
-
-> **Goal:** Combine strong problem-solving skills with practical development to grow into a well-rounded software engineer.
-
+My focus is on progressing from strong programming fundamentals toward building **practical, reliable, and well-structured software**.
 
 ---
 
 ## 🎯 Current Focus
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 🧠 DSA
-
-Problem Solving & Algorithms
-
-</td>
-<td align="center" width="25%">
-
-### 🌐 Full-Stack
-
-Building Practical Applications
-
-</td>
-<td align="center" width="25%">
-
-### 🤖 AI/ML
-
-Exploring AI-Powered Solutions
-
-</td>
-<td align="center" width="25%">
-
-### ⚙️ Engineering
-
-APIs · Databases · Git
-
-</td>
-</tr>
-</table>
+* 🧠 **DSA & Problem Solving**
+* 🌐 **Full-Stack Development**
+* 🤖 **AI/ML Integration**
+* 🗄️ **Backend, APIs & Databases**
+* 🔧 **Git, GitHub & Deployment**
+* 🚀 **Building Real-World Projects**
 
 ---
 
