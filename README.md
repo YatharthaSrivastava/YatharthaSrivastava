@@ -22,38 +22,17 @@ I'm a **Computer Science Engineering student** focused on building practical sof
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Languages
+**Languages:** C · C++ · Python · Java · JavaScript
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js" />
-</p>
+**Frontend:** HTML · CSS · JavaScript · React · Tailwind CSS
 
-### Frontend
+**Backend:** Node.js · FastAPI · REST APIs
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
+**Databases:** MongoDB · MySQL · Firebase
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi" />
-</p>
-
-### Databases & Services
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
-</p>
-
-### Tools & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel" />
-</p>
-
+**Tools:** Git · GitHub · VS Code · npm · Vercel
 
 ---
 
