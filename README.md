@@ -80,13 +80,6 @@ I practice problems with an emphasis on **understanding solutions and analyzing 
 
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YatharthaSrivastava\&show_icons=true\&theme=tokyonight\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YatharthaSrivastava\&layout=compact\&theme=tokyonight\&hide_border=true)
-
----
 
 ## 📫 Connect With Me
 
