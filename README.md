@@ -66,7 +66,7 @@ Currently strengthening my problem-solving skills with **DSA in C++**, focusing 
 
 **Arrays · Strings · Hashing · Sorting & Searching · Linked Lists · Trees · Graphs**
 
-I emphasize understanding solutions and analyzing **time and space complexity**.
+I emphasize understanding solutions and analyzing **time complexity and space complexity**.
 
 ---
 
