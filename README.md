@@ -58,6 +58,8 @@ An AI-powered health monitoring platform designed to analyze lifestyle factors s
 
 **Focus:** AI/ML Integration · Data Analysis · Real-World Problem Solving · User-Focused Application Development
 
+🔗 **[View Repository](https://github.com/YatharthaSrivastava/HealthGuard-AI)**
+
 ---
 
 ## 🧠 DSA & Problem Solving
