@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YatharthaSrivastava/YatharthaSrivastava/main/banner.png" width="100%" alt="Yathartha Srivastava">
+<img src="https://raw.githubusercontent.com/YatharthaSrivastava/YatharthaSrivastava/main/Banner1.png" width="100%" alt="Yathartha Srivastava">
 
 ### Computer Science Engineering Student · Software Developer · Problem Solver
 
