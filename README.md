@@ -165,15 +165,6 @@ My current engineering interests include:
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YatharthaSrivastava&theme=github_dark&utcOffset=5.5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YatharthaSrivastava&theme=github&utcOffset=5.5" />
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YatharthaSrivastava&theme=github_dark&utcOffset=5.5" alt="Productive coding time" />
-</picture>
-
-<br />
-<br />
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/58a6ff/YatharthaSrivastava" />
   <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/1f6feb/YatharthaSrivastava" />
   <img width="92%" src="https://ghchart.rshah.org/58a6ff/YatharthaSrivastava" alt="GitHub contribution heatmap" />
