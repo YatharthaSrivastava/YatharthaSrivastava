@@ -151,9 +151,9 @@ My current engineering interests include:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YatharthaSrivastava&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YatharthaSrivastava&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YatharthaSrivastava&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YatharthaSrivastava&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YatharthaSrivastava&theme=github" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YatharthaSrivastava&theme=github_dark" alt="GitHub statistics" />
 </picture>
 &nbsp;
 <picture>
